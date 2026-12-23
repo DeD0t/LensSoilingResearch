@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "mode": "research",
+  "sources": 120,
+  "sequences": 360,
+  "image_mask_pairs": 8640,
+  "clean_pairs": 2880,
+  "dirty_pairs": 5760,
+  "split_counts": {
+    "val": 1296,
+    "train": 6048,
+    "test": 1296
+  },
+  "distinct_dirty_fields": 240,
+  "recomputed_pairs": 8640,
+  "checks": [
+    "manifest checksums",
+    "source/group/hash uniqueness",
+    "split integrity",
+    "sequence/frame order",
+    "fixed fields",
+    "range/coverage",
+    "RGB and mask geometry",
+    "exact mask from alpha",
+    "file hashes",
+    "pixel-by-pixel recomputation"
+  ]
+}

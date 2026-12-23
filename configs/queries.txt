@@ -1,0 +1,12 @@
+urban: walking street video
+urban: city street pan
+indoor: museum interior pan
+indoor: corridor video
+nature: forest walk video
+nature: landscape camera pan
+industrial: factory interior video
+industrial: railway workshop video
+open: park walking video
+open: landscape walking video
+low_light: night street walking video
+low_light: evening city pan

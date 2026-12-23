@@ -1,0 +1,5 @@
+nature: Category:Videos of forests
+nature: Category:Videos of rivers
+nature: Category:Videos of waterfalls
+nature: Category:Videos of streams
+nature: Category:Videos of lakes

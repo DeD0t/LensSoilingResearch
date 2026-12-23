@@ -1,0 +1,23 @@
+purpose: pilot
+seed: 2026
+width: 384
+height: 256
+fps: 5
+frames_per_sequence: 24
+split_counts:
+  train: 1
+  val: 1
+  test: 1
+alpha_threshold: 0.10
+generation_version: "1.0"
+contamination:
+  coverage_bins: [[0.02, 0.05], [0.05, 0.12], [0.12, 0.25]]
+  max_attempts: 160
+  opaque:
+    peak_alpha: [0.85, 1.0]
+    kappa: [0.88, 1.0]
+    sigma: [0.5, 2.0]
+  semi:
+    peak_alpha: [0.25, 0.65]
+    kappa: [0.25, 0.65]
+    sigma: [1.5, 6.0]

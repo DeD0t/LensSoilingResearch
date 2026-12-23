@@ -1,0 +1,27 @@
+{
+  "sources": 120,
+  "sequences": 360,
+  "pairs": 8640,
+  "pairs_by_split": {
+    "val": 1296,
+    "train": 6048,
+    "test": 1296
+  },
+  "pairs_by_variant": {
+    "clean": 2880,
+    "opaque": 2880,
+    "semi": 2880
+  },
+  "licenses_by_source": {
+    "CC0": 28,
+    "CC BY 3.0": 55,
+    "CC BY 4.0": 31,
+    "CC BY 2.0": 6
+  },
+  "positive_mask_pixels": 56330760,
+  "all_mask_pixels": 849346560,
+  "global_foreground_fraction": 0.06632246794524016,
+  "total_dataset_file_bytes": 1568748109,
+  "dataset_info_sha256": "9fd20f4dc869f08677ad2023e710479b750fd7d4445fb82ccb8afc6c49821a0c",
+  "note": "Descriptive metadata statistics, not segmentation performance. Run validate --deep separately; no image files validated here."
+}

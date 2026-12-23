@@ -1,0 +1,23 @@
+# Frozen Stage-1 grid. This file is not a training config.
+epsilon: 0.000001
+history: 5
+history_sensitivity: [1, 3, 5, 8, 12]
+primary_first_frame: 13
+beta_grid: [0.25, 0.5, 0.75]
+lambda_grid: [0.0, 0.5, 1.0, 2.0]
+threshold_grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+motion:
+  nfeatures: 1500
+  ratio: 0.75
+  dirty_threshold: 0.7
+  min_inliers: 20
+  ransac_threshold: 3.0
+  ransac_iterations: 2000
+  ransac_confidence: 0.99
+  refine_iterations: 10
+  singular_min: 0.5
+  singular_max: 2.0
+  grid: 4
+  error_scale: 3.0
+  displacement_scale: 16.0
+  rng_seed: 2026

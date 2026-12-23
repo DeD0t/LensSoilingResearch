@@ -1,0 +1,224 @@
+{
+  "status": "frozen_before_test",
+  "test_evaluated": false,
+  "plan": {
+    "stage51_frozen_sha256": "8d02fe642135eff24d423258d492463f4a905749529c27908d0937c7a65dbc1b",
+    "main_history": 5,
+    "beta": 0.75,
+    "lam3": 2.0,
+    "lam4": 1.0,
+    "common_threshold": 0.6,
+    "aux_threshold": 0.5,
+    "history_sensitivity": [
+      1,
+      3,
+      5,
+      8,
+      12
+    ],
+    "weighting_ablations": [
+      "no_q",
+      "no_m",
+      "no_qm"
+    ],
+    "windows": {
+      "all": 24,
+      "primary": 12
+    },
+    "primary_first_frame": 13,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 2026,
+    "correlation_windows": [
+      9,
+      17,
+      33
+    ],
+    "correlation_thresholds": [
+      0.5,
+      0.7,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "correlation_history": 5,
+    "correlation_min_variance": 6.151480199923106e-05,
+    "benchmark_seed": 42,
+    "benchmark_repeats": 2,
+    "benchmark_warmup": 12,
+    "benchmark_sources_per_scene": 1,
+    "motion_descriptive_g_boundary": 0.1
+  },
+  "dataset": {
+    "dataset_info_sha256": "9fd20f4dc869f08677ad2023e710479b750fd7d4445fb82ccb8afc6c49821a0c",
+    "validation_report_sha256": "86abab181e35d49b6bc2cc4728a82dcb62f4e2c5d9525cdd3cba4031fada260f",
+    "statistics_report_sha256": "a096164ad1679d677687388ea6aec784d46c47f3cab8fa0343750a78bc8817a1"
+  },
+  "checkpoints": {
+    "42": "30ede61a5ae4776178b604e0615395cb09991d09e6ef145a42133b0d4d510141",
+    "43": "530e2f8281987ffd1c077d11f0e073f78f606385e52c672e8482354d4b68fe20",
+    "44": "b7a77e23b2dd12f09b4261e86b48b38118219b2e6da360be24ebb9bfed2135c8"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2050",
+    "gpu_memory_bytes": 4294508544,
+    "amp_training": false,
+    "deterministic_algorithms": true,
+    "opencv": "4.11.0",
+    "opencv_threads": 1
+  },
+  "stage51_runs": {
+    "42": "f8b8827284fd4c81d9bbcb72b3be9d8d4cde507875ee1289880d73edf7837934",
+    "43": "6acdcec15300bf77f767bf68699852f94d158e7d04604ee95dfb72fe7a5c13d2",
+    "44": "c03691352aac521194b7b6854e35f43e87669bfdeb874c592e6e3a4e573ab50c"
+  },
+  "code": {
+    "stage6.py": "fcd13511a9da406869913f9c77fccb61b02c63a74924aea7d79dfc1fd0d1111a",
+    "stats6.py": "f3924804447955c8e6cfbdff68b37ceecf22fe44b713a62d95c5272d7bdc9357",
+    "correlation6.py": "61f3dd5f118c684d09ce7b947db780f86964a2360610df679c38b281fc253e5f"
+  },
+  "settings": {
+    "B0": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B1_K01": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B2_K01": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_K01": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B1_K03": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B2_K03": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_K03": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B1": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B2": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B1_K08": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B2_K08": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_K08": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B1_K12": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "B2_K12": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_K12": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B2_no_q": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_no_q": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B2_no_m": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_no_m": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B2_no_qm": [
+      0.75,
+      0.0,
+      0.6
+    ],
+    "B3_no_qm": [
+      0.75,
+      2.0,
+      0.6
+    ],
+    "B1_AUX": [
+      0.0,
+      0.0,
+      0.5
+    ],
+    "B4": [
+      0.0,
+      1.0,
+      0.6
+    ],
+    "B4_AUX": [
+      0.0,
+      1.0,
+      0.5
+    ]
+  },
+  "correlation": {
+    "window": 9,
+    "threshold": 0.9,
+    "validation_iou": 0.2138025303128256,
+    "validation_fpa": 0.11098127011899594
+  },
+  "files_sha256": {
+    "correlation_val_counts.csv": "8254b6703f20f3804e0567b0b1fedb123be0a8bb4d5e2e525b1218ec8a0a9049",
+    "correlation_val_grid.csv": "b3a72e8f47bf7790e60f7fec998017cdfdbc5510c4329f17da8f4d50588cb6c4"
+  }
+}

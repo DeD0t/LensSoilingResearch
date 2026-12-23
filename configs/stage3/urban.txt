@@ -1,0 +1,8 @@
+urban: Category:Videos of cities
+urban: Category:Videos of road traffic
+urban: Category:Videos from Prague
+urban: Category:Videos from San Francisco
+urban: Category:Videos from Tbilisi
+urban: Category:Videos from Berlin
+urban: Category:Videos of urban squares
+urban: Category:Videos from Istanbul

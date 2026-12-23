@@ -1,0 +1,178 @@
+{
+  "mode": "research_validation_only",
+  "method": "B0",
+  "test_evaluated": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dataset": {
+    "dataset_info_sha256": "9fd20f4dc869f08677ad2023e710479b750fd7d4445fb82ccb8afc6c49821a0c",
+    "validation_report_sha256": "86abab181e35d49b6bc2cc4728a82dcb62f4e2c5d9525cdd3cba4031fada260f",
+    "statistics_report_sha256": "a096164ad1679d677687388ea6aec784d46c47f3cab8fa0343750a78bc8817a1"
+  },
+  "statistics": [
+    {
+      "evaluation": "fixed_05_primary",
+      "metric": "iou",
+      "mean": 0.7005177593221644,
+      "sample_sd": 0.00544905239602156,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_primary",
+      "metric": "dice",
+      "mean": 0.7861725401846744,
+      "sample_sd": 0.007508504700033052,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_primary",
+      "metric": "precision",
+      "mean": 0.8352038207945937,
+      "sample_sd": 0.03440317832723948,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_primary",
+      "metric": "recall",
+      "mean": 0.7879771690554457,
+      "sample_sd": 0.029220215060058383,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_primary",
+      "metric": "fpa",
+      "mean": 0.014108901161225243,
+      "sample_sd": 0.007154194516053513,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_all_frames",
+      "metric": "iou",
+      "mean": 0.7006713902055675,
+      "sample_sd": 0.0004963778960355355,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_all_frames",
+      "metric": "dice",
+      "mean": 0.7875165909999216,
+      "sample_sd": 0.0022582015394899857,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_all_frames",
+      "metric": "precision",
+      "mean": 0.8297110802462907,
+      "sample_sd": 0.027438760338649806,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_all_frames",
+      "metric": "recall",
+      "mean": 0.7877256459356079,
+      "sample_sd": 0.02229171601168315,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "fixed_05_all_frames",
+      "metric": "fpa",
+      "mean": 0.012662636399759678,
+      "sample_sd": 0.005373243604645904,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_primary",
+      "metric": "iou",
+      "mean": 0.7028864748139948,
+      "sample_sd": 0.0075333540490591456,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_primary",
+      "metric": "dice",
+      "mean": 0.7878891119840626,
+      "sample_sd": 0.00823263661148047,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_primary",
+      "metric": "precision",
+      "mean": 0.8354852840111571,
+      "sample_sd": 0.024853615581497356,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_primary",
+      "metric": "recall",
+      "mean": 0.7893289933291232,
+      "sample_sd": 0.017337488956499152,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_primary",
+      "metric": "fpa",
+      "mean": 0.01453520535441583,
+      "sample_sd": 0.008743283059851153,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_all_frames",
+      "metric": "iou",
+      "mean": 0.7028327764692901,
+      "sample_sd": 0.0025681850690902194,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_all_frames",
+      "metric": "dice",
+      "mean": 0.7889754470638476,
+      "sample_sd": 0.0025126588712147445,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_all_frames",
+      "metric": "precision",
+      "mean": 0.8305324971995532,
+      "sample_sd": 0.015291911144043492,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_all_frames",
+      "metric": "recall",
+      "mean": 0.788978028955745,
+      "sample_sd": 0.011006674179369852,
+      "defined": 3,
+      "undefined": 0
+    },
+    {
+      "evaluation": "selected_all_frames",
+      "metric": "fpa",
+      "mean": 0.012977662891026878,
+      "sample_sd": 0.006633484746254191,
+      "defined": 3,
+      "undefined": 0
+    }
+  ],
+  "note": "Sample SD across three training seeds, not confidence interval across independent scenes. Preliminary validation only; test stays untouched."
+}

@@ -1,0 +1,12 @@
+# Exploratory validation protocol defined after Stage 5, before Stage 5.1.
+# Stage-5 results and original primary hypothesis are not changed.
+stage5_frozen_sha256: e2112b1a761a1007a6950f180f4711130e583c554c0c5aa58d279a474f9cb9c5
+histories: [1, 3, 5, 8, 12]
+main_history: 5
+primary_first_frame: 13
+beta: 0.75
+stage5_lambda: 2.0
+common_threshold: 0.6
+b1_auxiliary_threshold: 0.5
+b4_lambda_grid: [0.0, 0.5, 1.0, 2.0, 4.0]
+ablation_modes: [no_q, no_m, no_qm]

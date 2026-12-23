@@ -1,0 +1,7 @@
+urban: Category:Videos of cities
+urban: Category:Videos of road traffic
+indoor: Category:Videos of museums
+nature: Category:Videos of forests
+industrial: Category:Videos of manufacturing
+open: Category:Videos of mountains
+low_light: Category:Videos of night

@@ -1,0 +1,98 @@
+{
+  "mode": "stage51_validation_selected_for_secondary_test",
+  "test_evaluated": false,
+  "original_stage5_frozen_sha256": "e2112b1a761a1007a6950f180f4711130e583c554c0c5aa58d279a474f9cb9c5",
+  "dataset": {
+    "dataset_info_sha256": "9fd20f4dc869f08677ad2023e710479b750fd7d4445fb82ccb8afc6c49821a0c",
+    "validation_report_sha256": "86abab181e35d49b6bc2cc4728a82dcb62f4e2c5d9525cdd3cba4031fada260f",
+    "statistics_report_sha256": "a096164ad1679d677687388ea6aec784d46c47f3cab8fa0343750a78bc8817a1"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "checkpoints": {
+    "42": "30ede61a5ae4776178b604e0615395cb09991d09e6ef145a42133b0d4d510141",
+    "43": "530e2f8281987ffd1c077d11f0e073f78f606385e52c672e8482354d4b68fe20",
+    "44": "b7a77e23b2dd12f09b4261e86b48b38118219b2e6da360be24ebb9bfed2135c8"
+  },
+  "stage51_runs": {
+    "42": "f8b8827284fd4c81d9bbcb72b3be9d8d4cde507875ee1289880d73edf7837934",
+    "43": "6acdcec15300bf77f767bf68699852f94d158e7d04604ee95dfb72fe7a5c13d2",
+    "44": "c03691352aac521194b7b6854e35f43e87669bfdeb874c592e6e3a4e573ab50c"
+  },
+  "plan": {
+    "stage5_frozen_sha256": "e2112b1a761a1007a6950f180f4711130e583c554c0c5aa58d279a474f9cb9c5",
+    "histories": [
+      1,
+      3,
+      5,
+      8,
+      12
+    ],
+    "main_history": 5,
+    "primary_first_frame": 13,
+    "beta": 0.75,
+    "stage5_lambda": 2.0,
+    "common_threshold": 0.6,
+    "b1_auxiliary_threshold": 0.5,
+    "b4_lambda_grid": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "ablation_modes": [
+      "no_q",
+      "no_m",
+      "no_qm"
+    ]
+  },
+  "stage51_code": {
+    "stage51.py": "ce39302bfe124320ca43fa4589f08e4346769f89c4cd8784244692630fdf26e8",
+    "temporal51.py": "9153a402eff7be593f46a22200eca5598afcd492e0f3071443b6f44eeaf9c4d4"
+  },
+  "stage5_code": {
+    "stage5.py": "81c95533570faad501c5efe4d1520a15aae605ce8a4d68c225492113f185fdef",
+    "temporal.py": "1fda8d63f04dd3c6d368b5e901461f7b784f6fbf2a0dcdc791481f37c83483fe"
+  },
+  "baseline_code": {
+    "stage4.py": "34588f8b620e396ea6279d5117ebdde9c9c9cd488bd736527c40fc896cfd208a",
+    "baseline.py": "f2322afc06e5b981a529f7b7912ebc8e047d7f2208592589e14e2ffeef34b16f",
+    "baseline_data.py": "d3c543e0eeda8f902b7cdb19cca0c469d4272119472ff7f419ad0ea1ad125439"
+  },
+  "original_primary_parameters": {
+    "B0": {
+      "beta": 0.0,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B1": {
+      "beta": 0.0,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B2": {
+      "beta": 0.75,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B3": {
+      "beta": 0.75,
+      "lam": 2.0,
+      "threshold": 0.6
+    }
+  },
+  "original_primary_hypothesis": "B3 minus B2, unchanged K=5, same beta and threshold",
+  "secondary_b4_parameters": {
+    "history": 5,
+    "lam": 1.0,
+    "threshold": 0.5,
+    "weighting": "full"
+  },
+  "secondary_b4_common_threshold": 0.6,
+  "selection_rule": "B4: max mean validation source-macro IoU across seeds at K=5, threshold=.5, tie lower lambda. lambda=0 equals auxiliary B1. No selection on common .6, other K, or test data.",
+  "secondary_hypothesis": "B4 minus B1_AUX; exploratory development after Stage 5; independent test later, not substitution for original hypothesis"
+}

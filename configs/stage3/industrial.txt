@@ -1,0 +1,10 @@
+industrial: Category:Videos of manufacturing
+industrial: Category:Videos of manufacturing processes
+industrial: Category:Videos of industrial engineering
+industrial: Category:Videos of mining
+industrial: Category:Videos of machine tools
+industrial: Category:Videos of conveyor technology
+industrial: Category:Videos of industry
+industrial: Category:Videos of food industry
+industrial: Category:Videos of textile manufacturing
+industrial: Category:Videos of engineering

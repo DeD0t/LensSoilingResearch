@@ -1,0 +1,24 @@
+{
+  "mode": "research",
+  "generation_version": "1.0",
+  "source_count": 120,
+  "sequence_count": 360,
+  "image_count": 8640,
+  "split_counts": {
+    "train": 6048,
+    "val": 1296,
+    "test": 1296
+  },
+  "variant_counts": {
+    "clean": 2880,
+    "opaque": 2880,
+    "semi": 2880
+  },
+  "source_plan_sha256": "238bd1ab364008a4beb1a4ae20c19889d8d251436990b20886be7a395f64967f",
+  "config_sha256": "a582adb78c30a9fcd2f5643c5a0d0480f1f1221128b58ac25019583bdb80965a",
+  "metadata_sha256": "9df5687b7e33a2cecff97da82b7c825321c32c6f7938c3f153d8a5d275f7da58",
+  "sources_sha256": "9a7c596ae1d6a496f10a4c7881a0207ee78da101f0e3de9fe35d95673e71d729",
+  "sequences_sha256": "5439e353ec898c566ebf2d50140dd35640340a595f060416371863529649104f",
+  "quality_warnings_acknowledged": true,
+  "note": "Modelled contamination, exact procedural masks; not real optical ground truth."
+}

@@ -1,0 +1,107 @@
+{
+  "mode": "validation_selected_frozen_for_future_test",
+  "test_evaluated": false,
+  "dataset": {
+    "dataset_info_sha256": "9fd20f4dc869f08677ad2023e710479b750fd7d4445fb82ccb8afc6c49821a0c",
+    "validation_report_sha256": "86abab181e35d49b6bc2cc4728a82dcb62f4e2c5d9525cdd3cba4031fada260f",
+    "statistics_report_sha256": "a096164ad1679d677687388ea6aec784d46c47f3cab8fa0343750a78bc8817a1"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "checkpoints": {
+    "42": "30ede61a5ae4776178b604e0615395cb09991d09e6ef145a42133b0d4d510141",
+    "43": "530e2f8281987ffd1c077d11f0e073f78f606385e52c672e8482354d4b68fe20",
+    "44": "b7a77e23b2dd12f09b4261e86b48b38118219b2e6da360be24ebb9bfed2135c8"
+  },
+  "stage5_runs": {
+    "42": "9f7694cba186aea0667edf8ec0c1634b551887774a82cd06cf0ad37e4e3abe40",
+    "43": "a100604242c2a33c4b726c55554acd0a89b3df72eeec7676858a881f2892fd3a",
+    "44": "fec994c8d5cd68b44d0f76d213bd5d8df3927376ecfe070d8b6021d0dbf2fcee"
+  },
+  "config": {
+    "epsilon": 1e-06,
+    "history": 5,
+    "history_sensitivity": [
+      1,
+      3,
+      5,
+      8,
+      12
+    ],
+    "primary_first_frame": 13,
+    "beta_grid": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "lambda_grid": [
+      0.0,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "threshold_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "motion": {
+      "nfeatures": 1500,
+      "ratio": 0.75,
+      "dirty_threshold": 0.7,
+      "min_inliers": 20,
+      "ransac_threshold": 3.0,
+      "ransac_iterations": 2000,
+      "ransac_confidence": 0.99,
+      "refine_iterations": 10,
+      "singular_min": 0.5,
+      "singular_max": 2.0,
+      "grid": 4,
+      "error_scale": 3.0,
+      "displacement_scale": 16.0,
+      "rng_seed": 2026
+    }
+  },
+  "code": {
+    "stage5.py": "81c95533570faad501c5efe4d1520a15aae605ce8a4d68c225492113f185fdef",
+    "temporal.py": "1fda8d63f04dd3c6d368b5e901461f7b784f6fbf2a0dcdc791481f37c83483fe"
+  },
+  "baseline_code": {
+    "stage4.py": "34588f8b620e396ea6279d5117ebdde9c9c9cd488bd736527c40fc896cfd208a",
+    "baseline.py": "f2322afc06e5b981a529f7b7912ebc8e047d7f2208592589e14e2ffeef34b16f",
+    "baseline_data.py": "d3c543e0eeda8f902b7cdb19cca0c469d4272119472ff7f419ad0ea1ad125439"
+  },
+  "parameters": {
+    "B0": {
+      "beta": 0.0,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B1": {
+      "beta": 0.0,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B2": {
+      "beta": 0.75,
+      "lam": 0.0,
+      "threshold": 0.6
+    },
+    "B3": {
+      "beta": 0.75,
+      "lam": 2.0,
+      "threshold": 0.6
+    }
+  },
+  "auxiliary_thresholds": {
+    "B0": 0.6,
+    "B1": 0.5
+  },
+  "selection_rule": "Mean of validation source-macro IoU across 3 seeds. B2 first: maximize IoU, lower FPA, threshold nearest .5 then lower, beta nearest .5 then lower. B3: same beta/threshold; maximize IoU, lower FPA, lower lambda. Primary B0/B1 same threshold as B2/B3.",
+  "primary_first_frame": 13
+}

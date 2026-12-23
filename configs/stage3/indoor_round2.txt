@@ -1,0 +1,15 @@
+indoor: Category:Videos of elevators
+indoor: Category:Videos of escalators
+indoor: Category:Videos of paternosters
+indoor: Category:Videos of the Rijksmuseum
+indoor: Category:Videos of the Amsterdam RAI Exhibition and Convention Centre
+indoor: Category:Videos of Amsterdam Central station
+indoor: Category:Video of the Stedelijk Museum Amsterdam
+indoor: Category:Videos of Technorama
+indoor: Category:Videos by Statens Museum for Kunst
+indoor: Category:Videos from The Children's Museum of Indianapolis
+indoor: Category:Videos of churches
+indoor: Category:Videos of Moscow Metro
+indoor: Category:Videos of Saint Petersburg Metro
+indoor: Category:Videos of metro in Prague
+indoor: Category:Videos of rapid transit in Paris

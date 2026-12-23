@@ -1,0 +1,7 @@
+﻿scene,train,val,test,total
+urban,14,3,3,20
+indoor,14,3,3,20
+nature,14,3,3,20
+industrial,14,3,3,20
+open,14,3,3,20
+low_light,14,3,3,20

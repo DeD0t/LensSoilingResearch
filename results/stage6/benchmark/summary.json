@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "mode": "stage6_isolated_latency",
+  "protocol_sha256": "b21e67baa3247b0b27381026fac85a94b66cf04e24d674401938544d4aa169eb",
+  "code": {
+    "stage6.py": "fcd13511a9da406869913f9c77fccb61b02c63a74924aea7d79dfc1fd0d1111a",
+    "stats6.py": "f3924804447955c8e6cfbdff68b37ceecf22fe44b713a62d95c5272d7bdc9357",
+    "correlation6.py": "61f3dd5f118c684d09ce7b947db780f86964a2360610df679c38b281fc253e5f"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2050",
+    "gpu_memory_bytes": 4294508544,
+    "amp_training": false,
+    "deterministic_algorithms": true,
+    "opencv": "4.11.0",
+    "opencv_threads": 1
+  },
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "torch_threads": 4,
+  "os_logical_cpus": 16,
+  "selected_sources": {
+    "urban": "commons-174481097",
+    "indoor": "commons-117213682",
+    "nature": "commons-148264734",
+    "industrial": "commons-25975539",
+    "open": "commons-142759404",
+    "low_light": "commons-197031289"
+  },
+  "batch_size": 1,
+  "warmup_frames_per_sequence": 12,
+  "measured_frames_per_method": 432,
+  "repeats": 2,
+  "scope": "Decoded RGB through preprocessing, full FP32 network (if applicable), CPU/GPU transfer, temporal algorithm and binary threshold. No file IO, decoding, reference metrics or visualization. CUDA synchronized.",
+  "parameters": 482625,
+  "results": [
+    {
+      "method": "B0",
+      "frames": 432,
+      "mean_ms": 19.00226111111111,
+      "sample_sd_ms": 0.8535920173753014,
+      "median_ms": 18.69415,
+      "p95_ms": 20.89924,
+      "fps_from_mean": 52.625316226987024,
+      "trainable_parameters": 482625
+    },
+    {
+      "method": "B1",
+      "frames": 432,
+      "mean_ms": 19.623406481481485,
+      "sample_sd_ms": 1.5706884706809465,
+      "median_ms": 19.3201,
+      "p95_ms": 21.54899,
+      "fps_from_mean": 50.959551846601926,
+      "trainable_parameters": 482625
+    },
+    {
+      "method": "B2",
+      "frames": 432,
+      "mean_ms": 209.05694212962965,
+      "sample_sd_ms": 92.18688067064778,
+      "median_ms": 233.9284,
+      "p95_ms": 342.87612499999994,
+      "fps_from_mean": 4.78338575994253,
+      "trainable_parameters": 482625
+    },
+    {
+      "method": "B3",
+      "frames": 432,
+      "mean_ms": 224.16547569444447,
+      "sample_sd_ms": 103.00056990132151,
+      "median_ms": 245.36865,
+      "p95_ms": 389.22187499999995,
+      "fps_from_mean": 4.460990243489056,
+      "trainable_parameters": 482625
+    },
+    {
+      "method": "B4",
+      "frames": 432,
+      "mean_ms": 216.80194421296295,
+      "sample_sd_ms": 93.23202384844637,
+      "median_ms": 240.92680000000001,
+      "p95_ms": 352.99278499999997,
+      "fps_from_mean": 4.612504761570346,
+      "trainable_parameters": 482625
+    },
+    {
+      "method": "NCC",
+      "frames": 432,
+      "mean_ms": 7.344925694444445,
+      "sample_sd_ms": 2.435636782592276,
+      "median_ms": 6.713749999999999,
+      "p95_ms": 13.488854999999981,
+      "fps_from_mean": 136.14841614481955,
+      "trainable_parameters": 0
+    }
+  ],
+  "files_sha256": {
+    "latency_frames.csv": "047746c90757fd17bd4d58b723bd0a089104e76f36f7b6c6b2bbcf1450b6a3e3",
+    "latency_summary.csv": "fc7b8b016a138611f96489987b08422e2bbce241d3960496ae93de647ebc5efc"
+  }
+}
